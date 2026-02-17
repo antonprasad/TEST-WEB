@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | St. Raphael's English Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            gold: '#fbbf24',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center gap-2">
+                        <div
+                            class="w-10 h-10 bg-brand-900 text-brand-gold flex items-center justify-center rounded-lg font-bold text-xl">
+                            St.R</div>
+                        <span class="text-2xl font-bold text-brand-900">St. Raphael's</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-brand-600 transition">Home</a>
+                    <a href="about.html" class="text-brand-900 font-semibold hover:text-brand-600 transition">About
+                        Us</a>
+                    <a href="courses.html" class="text-gray-600 hover:text-brand-600 transition">Courses</a>
+                    <a href="register.html"
+                        class="px-5 py-2.5 rounded-full bg-brand-600 text-white font-semibold hover:bg-brand-800 transition shadow-md">Join
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-brand-900 py-20 text-center text-white">
+        <div class="max-w-3xl mx-auto px-4" data-aos="fade-up">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4">Our Story & Mission</h1>
+            <p class="text-xl text-brand-100">Dedicated to excellence in English education since 2010.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <!-- Placeholder for Teacher/Institute Image -->
+                    <div
+                        class="bg-gray-200 rounded-2xl h-96 w-full flex items-center justify-center text-gray-400 overflow-hidden shadow-2xl relative">
+                        <!-- You can replace this src with a real image later -->
+                        <img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Classroom" class="object-cover w-full h-full">
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold text-brand-900 mb-6">Who We Are</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        St. Raphael's English Institute was founded with a singular vision: to bridge the gap between
+                        potential and opportunity through the English language. We believe that English is not just a
+                        subject, but a tool for life.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Our institute provides a welcoming, encouraging environment where students from all backgrounds
+                        can thrive. Whether you are a school student aiming for high grades, or a professional looking
+                        to advance your career, we have a place for you.
+                    </p>
+                    <div
+                        class="border-l-4 border-brand-500 pl-6 italic text-gray-700 bg-brand-50 py-4 pr-4 rounded-r-lg">
+                        "Education is the most powerful weapon which you can use to change the world."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold text-brand-900 mb-4 flex items-center gap-3">
+                        <span class="text-brand-500 text-3xl">🎯</span> Our Mission
+                    </h3>
+                    <p class="text-gray-600">To provide high-quality, accessible, and practical English education that
+                        empowers individuals to achieve their academic and professional goals.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <h3 class="text-2xl font-bold text-brand-900 mb-4 flex items-center gap-3">
+                        <span class="text-brand-500 text-3xl">👁️</span> Our Vision
+                    </h3>
+                    <p class="text-gray-600">To be the leading English Language Institute recognized for producing
+                        confident, fluent, and capable speakers and writers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-gray-800 text-center">
+        <p>&copy; 2024 St. Raphael's English Institute.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+</body>
+
+</html>

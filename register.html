@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | St. Raphael's English Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            gold: '#fbbf24',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center gap-2">
+                        <div
+                            class="w-10 h-10 bg-brand-900 text-brand-gold flex items-center justify-center rounded-lg font-bold text-xl">
+                            St.R</div>
+                        <span class="text-2xl font-bold text-brand-900">St. Raphael's</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-brand-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-brand-600 transition">About Us</a>
+                    <a href="courses.html" class="text-gray-600 hover:text-brand-600 transition">Courses</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-brand-600 transition">Contact</a>
+                    <a href="register.html"
+                        class="px-5 py-2.5 rounded-full bg-brand-600 text-white font-semibold hover:bg-brand-800 transition shadow-md">Join
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-brand-900 py-16 text-center text-white">
+        <div class="max-w-3xl mx-auto px-4" data-aos="fade-down">
+            <h1 class="text-4xl font-serif font-bold mb-4">Student Registration</h1>
+            <p class="text-lg text-brand-100">Join our community of learners today.</p>
+        </div>
+    </header>
+
+    <!-- Registration Form Section -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden" data-aos="fade-up">
+                <div class="md:flex">
+                    <!-- Decorative Side -->
+                    <div
+                        class="md:w-1/3 bg-brand-800 p-10 text-white flex flex-col justify-between relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
+                        </div>
+                        <div class="relative z-10">
+                            <h3 class="text-2xl font-bold mb-6">Why Register?</h3>
+                            <ul class="space-y-4">
+                                <li class="flex items-center gap-3">
+                                    <span class="bg-brand-600 p-2 rounded-lg">🚀</span>
+                                    <span>Access to premium materials</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="bg-brand-600 p-2 rounded-lg">👨‍🏫</span>
+                                    <span>Expert mentorship</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="bg-brand-600 p-2 rounded-lg">🗣️</span>
+                                    <span>Interactive sessions</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="relative z-10 mt-10">
+                            <p class="text-brand-200 text-sm italic">"The beautiful thing about learning is that no one
+                                can take it away from you."</p>
+                            <p class="text-brand-200 text-sm font-bold mt-2">- B.B. King</p>
+                        </div>
+                    </div>
+
+                    <!-- Form Side -->
+                    <div class="md:w-2/3 p-10">
+                        <div class="text-center mb-8">
+                            <h2 class="text-3xl font-bold text-brand-900">Sign Up Now</h2>
+                            <p class="text-gray-500">Fill in your details diligently.</p>
+                        </div>
+
+                        <form id="registrationForm" onsubmit="event.preventDefault(); downloadToCSV();">
+
+                            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label class="block text-gray-700 font-bold mb-2">Student Name</label>
+                                    <input id="studentName" type="text" required
+                                        class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200 transition bg-gray-50"
+                                        placeholder="e.g. Kasun Perera">
+                                </div>
+                                <div>
+                                    <label class="block text-gray-700 font-bold mb-2">Age</label>
+                                    <input id="studentAge" type="number" required
+                                        class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200 transition bg-gray-50"
+                                        placeholder="e.g. 18">
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-gray-700 font-bold mb-2">School / University</label>
+                                <input id="studentSchool" type="text"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200 transition bg-gray-50"
+                                    placeholder="Your current educational institute">
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-gray-700 font-bold mb-2">Address</label>
+                                <textarea id="studentAddress" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200 transition bg-gray-50 h-24"
+                                    placeholder="Your residential address"></textarea>
+                            </div>
+
+                            <div class="mb-8">
+                                <label class="block text-gray-700 font-bold mb-2">WhatsApp Contact No.</label>
+                                <div class="flex">
+                                    <span
+                                        class="inline-flex items-center px-4 rounded-l-lg border border-r-0 border-gray-200 bg-gray-100 text-gray-500 font-bold">
+                                        +94
+                                    </span>
+                                    <input id="studentContact" type="tel" required
+                                        class="w-full px-4 py-3 rounded-r-lg border border-gray-200 focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-200 transition bg-gray-50"
+                                        placeholder="77 123 4567">
+                                </div>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full bg-brand-600 text-white font-bold py-4 rounded-xl hover:bg-brand-700 transition transform hover:-translate-y-1 shadow-lg shadow-brand-500/30 flex items-center justify-center gap-2">
+                                <span>Register Now</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                                </svg>
+                            </button>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-gray-800 text-center">
+        <p>&copy;
+            <script>document.write(new Date().getFullYear())</script> St. Raphael's English Institute.
+        </p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        function downloadToCSV() {
+            // Get form values
+            const name = document.getElementById('studentName').value;
+            const age = document.getElementById('studentAge').value;
+            const school = document.getElementById('studentSchool').value;
+            const address = document.getElementById('studentAddress').value.replace(/,/g, ' '); // Remove commas to prevent CSV issues
+            const contact = document.getElementById('studentContact').value;
+            const date = new Date().toLocaleString();
+
+            // Create CSV content (Header + Data)
+            // Using a simple format. Note: This creates a single row file for each registration.
+            let csvContent = "data:text/csv;charset=utf-8,";
+            csvContent += "Registration Date,Student Name,Age,School,Address,WhatsApp Number\r\n";
+            csvContent += `${date},${name},${age},${school},${address},'+94 ${contact}'`;
+
+            // Encode and create download link
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", `registration_${name.replace(/\s+/g, '_')}.csv`);
+            document.body.appendChild(link); // Required for FF
+
+            link.click(); // Trigger download
+            document.body.removeChild(link);
+
+            // Optional: Alert success
+            alert("Registration successful! The details have been downloaded as a file.");
+
+            // Clear form
+            document.getElementById('registrationForm').reset();
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Raphael's English Institute | Excellence in English</title>
+    <meta name="description"
+        content="Master the English language with St. Raphael's English Institute. Spoken English, Grammar, and Professional Writing classes.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9', // Sky blue
+                            600: '#0284c7',
+                            800: '#075985',
+                            900: '#0c4a6e', // Deep Navy
+                            gold: '#fbbf24',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Merriweather', serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center gap-2">
+                        <!-- Logo Placeholder -->
+                        <div
+                            class="w-10 h-10 bg-brand-900 text-brand-gold flex items-center justify-center rounded-lg font-bold text-xl">
+                            St.R</div>
+                        <span class="text-2xl font-bold text-brand-900">St. Raphael's</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-brand-900 font-semibold hover:text-brand-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-brand-600 transition">About Us</a>
+                    <a href="courses.html" class="text-gray-600 hover:text-brand-600 transition">Courses</a>
+                    <a href="register.html"
+                        class="px-5 py-2.5 rounded-full bg-brand-600 text-white font-semibold hover:bg-brand-800 transition transform hover:-translate-y-0.5 shadow-md">Join
+                        Now</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-900 focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white border-t" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-brand-900 bg-brand-50">Home</a>
+                <a href="about.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-brand-900 hover:bg-gray-50">About
+                    Us</a>
+                <a href="courses.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-brand-900 hover:bg-gray-50">Courses</a>
+                <a href="register.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-brand-600 font-bold hover:bg-gray-50">Join
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slideshow -->
+    <header class="relative bg-brand-900 h-screen flex items-center justify-center text-center px-4 overflow-hidden"
+        id="home">
+
+        <!-- Slideshow Backgrounds -->
+        <div class="absolute inset-0 w-full h-full z-0">
+            <!-- Slide 1 -->
+            <div class="absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-100 slide-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');">
+            </div>
+            <!-- Slide 2 -->
+            <div class="absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0 slide-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1513258496099-48168024aec0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');">
+            </div>
+            <!-- Slide 3 -->
+            <div class="absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-1000 ease-in-out opacity-0 slide-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1544928147-79a2dbc1f389?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');">
+            </div>
+            <!-- Overlay Gradient -->
+            <div class="absolute inset-0 bg-brand-900/80"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto" data-aos="fade-up">
+            <span class="block text-brand-gold font-bold tracking-wider uppercase mb-4 text-sm md:text-base">Unlock Your
+                Potential</span>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Speak English with <span class="text-brand-500">Confidence</span>
+            </h1>
+            <p class="text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light">
+                Join St. Raphael's English Institute and transform your future. Expert guidance for Spoken English,
+                Grammar, and Exams.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="courses.html"
+                    class="px-8 py-4 bg-brand-600 text-white rounded-full font-bold text-lg hover:bg-brand-500 transition shadow-lg hover:shadow-brand-500/30 transform hover:-translate-y-1">
+                    Explore Courses
+                </a>
+                <a href="contact.html"
+                    class="px-8 py-4 bg-transparent border-2 border-white text-white rounded-full font-bold text-lg hover:bg-white hover:text-brand-900 transition">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50 z-10">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3">
+                </path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-900 mb-4">Why Choose St. Raphael's?</h2>
+                <div class="w-24 h-1 bg-brand-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mb-6 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-900 mb-3">Spoken English Mastery</h3>
+                    <p class="text-gray-600 leading-relaxed">Overcome your fear of speaking. Our interactive sessions
+                        focus on real-world conversation skills.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mb-6 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-900 mb-3">Grammar & Writing</h3>
+                    <p class="text-gray-600 leading-relaxed">Master the rules. We simplify complex grammar and help you
+                        write professional documents flawlessly.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100 group"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mb-6 text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-900 mb-3">Expert Guidance</h3>
+                    <p class="text-gray-600 leading-relaxed">Learn from experienced educators dedicated to seeing you
+                        succeed. Personal attention for every student.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats/CTA Section -->
+    <section class="py-20 bg-brand-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div data-aos="zoom-in">
+                    <div class="text-5xl font-bold text-brand-500 mb-2">500+</div>
+                    <div class="text-gray-300">Students Qualified</div>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-5xl font-bold text-brand-500 mb-2">10+</div>
+                    <div class="text-gray-300">Years Experience</div>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-5xl font-bold text-brand-500 mb-2">100%</div>
+                    <div class="text-gray-300">Commitment</div>
+                </div>
+                <!-- Mini CTA -->
+                <div
+                    class="flex items-center justify-center p-6 bg-brand-800 rounded-xl transform rotate-2 hover:rotate-0 transition">
+                    <a href="register.html"
+                        class="text-xl font-bold hover:text-brand-gold transition flex items-center gap-2">
+                        Enroll Today
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-4">St. Raphael's English Institute</h4>
+                    <p class="mb-4">Empowering students with the language skills they need to succeed in a global world.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="courses.html" class="hover:text-white transition">Courses</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2">
+                        <li>123 Main Street, City Name</li>
+                        <li>(+94) 77 123 4567</li>
+                        <li>info@straphaels.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> St. Raphael's English Institute. All rights
+                reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+        });
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Hero Slideshow
+        const slides = document.querySelectorAll('.slide-bg');
+        let currentSlide = 0;
+
+        function nextSlide() {
+            // Remove opacity from current slide
+            slides[currentSlide].classList.remove('opacity-100');
+            slides[currentSlide].classList.add('opacity-0');
+
+            // Move to next slide
+            currentSlide = (currentSlide + 1) % slides.length;
+
+            // Add opacity to next slide
+            slides[currentSlide].classList.remove('opacity-0');
+            slides[currentSlide].classList.add('opacity-100');
+        }
+
+        // Change slide every 5 seconds
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+
+</html>
